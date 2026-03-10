@@ -32,7 +32,7 @@ describe('Testes de Calculos Trabalhistas', function () {
             function () { calcularLicenca('M') },
             { 
                 name: 'Error',
-                message: 'Sexo inválido. Por favor, insira "masculino" ou "feminino"'
+                message: 'Sexo inválido. Por favor, insira "masculino" ou "feminino".'
             }
 
         );
@@ -45,7 +45,7 @@ describe('Testes de Calculos Trabalhistas', function () {
             function () { calcularLicenca('F') },
             { 
                 name: 'Error',
-                message: 'Sexo inválido. Por favor, insira "masculino" ou "feminino"'
+                message: 'Sexo inválido. Por favor, insira "masculino" ou "feminino".'
             }
 
         );
